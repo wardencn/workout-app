@@ -1,0 +1,28 @@
+{
+  "exercises": [
+    { "id": "bench-press", "name": "Barbell Bench Press", "category": "push", "equipment": "barbell" },
+    { "id": "overhead-press", "name": "Standing Overhead Press", "category": "push", "equipment": "barbell" },
+    { "id": "incline-db-press", "name": "Incline Dumbbell Press", "category": "push", "equipment": "dumbbell" },
+    { "id": "db-lateral-raise", "name": "Dumbbell Lateral Raise", "category": "push", "equipment": "dumbbell" },
+    { "id": "close-grip-bench", "name": "Close-Grip Bench Press", "category": "push", "equipment": "barbell", "notes": "Heavy tricep compound" },
+    { "id": "db-skullcrusher", "name": "Dumbbell Skullcrusher", "category": "push", "equipment": "dumbbell" },
+    { "id": "overhead-tricep-ext", "name": "Dumbbell Overhead Tricep Extension", "category": "push", "equipment": "dumbbell" },
+    { "id": "cable-pushdown", "name": "Cable Tricep Pushdown", "category": "push", "equipment": "cable", "notes": "Cable constant tension earns it here" },
+    { "id": "deadlift", "name": "Conventional Deadlift", "category": "pull", "equipment": "barbell" },
+    { "id": "barbell-row", "name": "Barbell Bent-Over Row", "category": "pull", "equipment": "barbell" },
+    { "id": "pullup", "name": "Pull-Up", "category": "pull", "equipment": "bodyweight" },
+    { "id": "lat-pulldown", "name": "Lat Pulldown", "category": "pull", "equipment": "machine", "notes": "Machine earns it here — hard to match the stretch at top with free weights" },
+    { "id": "face-pull", "name": "Cable Face Pull", "category": "pull", "equipment": "cable", "notes": "Rear delt / upper back — cables are the right tool" },
+    { "id": "barbell-curl", "name": "Barbell Curl", "category": "pull", "equipment": "barbell" },
+    { "id": "db-curl", "name": "Dumbbell Curl", "category": "pull", "equipment": "dumbbell" },
+    { "id": "hammer-curl", "name": "Dumbbell Hammer Curl", "category": "pull", "equipment": "dumbbell", "notes": "Brachialis / brachioradialis" },
+    { "id": "incline-db-curl", "name": "Incline Dumbbell Curl", "category": "pull", "equipment": "dumbbell", "notes": "Long head stretch" },
+    { "id": "back-squat", "name": "Barbell Back Squat", "category": "legs", "equipment": "barbell" },
+    { "id": "rdl", "name": "Romanian Deadlift", "category": "legs", "equipment": "barbell" },
+    { "id": "bulgarian-split-squat", "name": "Bulgarian Split Squat", "category": "legs", "equipment": "dumbbell" },
+    { "id": "leg-curl", "name": "Seated Leg Curl", "category": "legs", "equipment": "machine", "notes": "Hamstring isolation — machine is the best tool" },
+    { "id": "kb-goblet-squat", "name": "Kettlebell Goblet Squat", "category": "legs", "equipment": "kettlebell" },
+    { "id": "standing-calf-raise", "name": "Standing Calf Raise", "category": "legs", "equipment": "dumbbell" },
+    { "id": "run-moderate", "name": "Moderate Run", "category": "cardio", "equipment": "none", "notes": "Moderate pace, 3-4 miles" }
+  ]
+}

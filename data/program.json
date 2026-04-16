@@ -1,0 +1,171 @@
+{
+  "program": {
+    "monday": {
+      "label": "Push",
+      "exercises": [
+        {
+          "exerciseId": "bench-press",
+          "sets": [
+            { "reps": 8, "weight": 135 },
+            { "reps": 8, "weight": 155 },
+            { "reps": 6, "weight": 175 },
+            { "reps": 6, "weight": 175 }
+          ]
+        },
+        {
+          "exerciseId": "overhead-press",
+          "sets": [
+            { "reps": 8, "weight": 85 },
+            { "reps": 8, "weight": 95 },
+            { "reps": 6, "weight": 105 }
+          ]
+        },
+        {
+          "exerciseId": "db-lateral-raise",
+          "sets": [
+            { "reps": 15, "weight": 20 },
+            { "reps": 15, "weight": 20 },
+            { "reps": 15, "weight": 20 }
+          ]
+        },
+        {
+          "exerciseId": "close-grip-bench",
+          "sets": [
+            { "reps": 8, "weight": 115 },
+            { "reps": 8, "weight": 135 },
+            { "reps": 8, "weight": 135 }
+          ]
+        },
+        {
+          "exerciseId": "cable-pushdown",
+          "sets": [
+            { "reps": 15, "weight": 50 },
+            { "reps": 15, "weight": 50 },
+            { "reps": 15, "weight": 50 }
+          ]
+        }
+      ]
+    },
+    "tuesday": {
+      "label": "Run",
+      "exercises": [
+        {
+          "exerciseId": "run-moderate",
+          "sets": [
+            { "reps": 0, "weight": 0, "note": "3-4 miles moderate pace" }
+          ]
+        }
+      ]
+    },
+    "wednesday": {
+      "label": "Pull",
+      "exercises": [
+        {
+          "exerciseId": "deadlift",
+          "sets": [
+            { "reps": 5, "weight": 225 },
+            { "reps": 5, "weight": 275 },
+            { "reps": 3, "weight": 315 }
+          ]
+        },
+        {
+          "exerciseId": "pullup",
+          "sets": [
+            { "reps": 8, "weight": 0 },
+            { "reps": 8, "weight": 0 },
+            { "reps": 8, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "lat-pulldown",
+          "sets": [
+            { "reps": 12, "weight": 130 },
+            { "reps": 12, "weight": 130 },
+            { "reps": 12, "weight": 130 }
+          ]
+        },
+        {
+          "exerciseId": "barbell-curl",
+          "sets": [
+            { "reps": 10, "weight": 65 },
+            { "reps": 10, "weight": 75 },
+            { "reps": 8, "weight": 85 }
+          ]
+        },
+        {
+          "exerciseId": "hammer-curl",
+          "sets": [
+            { "reps": 12, "weight": 30 },
+            { "reps": 12, "weight": 30 },
+            { "reps": 12, "weight": 30 }
+          ]
+        }
+      ]
+    },
+    "thursday": {
+      "label": "Run",
+      "exercises": [
+        {
+          "exerciseId": "run-moderate",
+          "sets": [
+            { "reps": 0, "weight": 0, "note": "3-4 miles moderate pace" }
+          ]
+        }
+      ]
+    },
+    "friday": {
+      "label": "Legs",
+      "exercises": [
+        {
+          "exerciseId": "back-squat",
+          "sets": [
+            { "reps": 6, "weight": 185 },
+            { "reps": 6, "weight": 205 },
+            { "reps": 5, "weight": 225 },
+            { "reps": 5, "weight": 225 }
+          ]
+        },
+        {
+          "exerciseId": "rdl",
+          "sets": [
+            { "reps": 8, "weight": 185 },
+            { "reps": 8, "weight": 205 },
+            { "reps": 8, "weight": 205 }
+          ]
+        },
+        {
+          "exerciseId": "bulgarian-split-squat",
+          "sets": [
+            { "reps": 10, "weight": 40 },
+            { "reps": 10, "weight": 40 },
+            { "reps": 10, "weight": 40 }
+          ]
+        },
+        {
+          "exerciseId": "leg-curl",
+          "sets": [
+            { "reps": 12, "weight": 100 },
+            { "reps": 12, "weight": 100 },
+            { "reps": 12, "weight": 100 }
+          ]
+        },
+        {
+          "exerciseId": "standing-calf-raise",
+          "sets": [
+            { "reps": 15, "weight": 50 },
+            { "reps": 15, "weight": 50 },
+            { "reps": 15, "weight": 50 }
+          ]
+        }
+      ]
+    },
+    "saturday": {
+      "label": "Rest",
+      "exercises": []
+    },
+    "sunday": {
+      "label": "Rest",
+      "exercises": []
+    }
+  }
+}
